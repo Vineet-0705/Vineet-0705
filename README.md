@@ -1,13 +1,14 @@
 # Hi, I'm Vineet Tosur
 
-2nd-year AI & ML student at VTU.
+2nd-year Artificial Intelligence and Machine Learning student at VTU.
 I enjoy turning ideas into small, working programs, and I'm always learning something new.
 
 ## About Me
-- Comfortable with Python (intermediate level)
+- Comfortable with Python 
 - Currently learning Data Structures & Algorithms (DSA)
 - Exploring Web Development
-- Curious about AI & Machine Learning
+- Enthusiasts
+- about AI & Machine Learning
 - Chess lover. It taught me to think a few moves ahead, in code too.
 
 ## What I'm Working On
