@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Vineet Tosur
 
-<!--
-**Vineet-0705/Vineet-0705** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd-year AI & ML student at VTU.
+I enjoy turning ideas into small, working programs, and I'm always learning something new.
 
-Here are some ideas to get you started:
+## About Me
+- Comfortable with Python (intermediate level)
+- Currently learning Data Structures & Algorithms (DSA)
+- Exploring Web Development
+- Curious about AI & Machine Learning
+- Chess lover. It taught me to think a few moves ahead, in code too.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Working On
+- Solving DSA problems in Python
+- Building small web projects
+- Practising Python by making mini-projects
+
+## Future Goals
+- Build a capstone project using AI/ML
+- Get hands-on experience through an internship
+- Contribute to open-source
+
+
+## Open to Internships
+I'm looking for an internship where I can learn, contribute and grow.
+
+## Let's Connect
+- Email: vineettosur13@gmail.com
+- LinkedIn: Vineet Tosur
